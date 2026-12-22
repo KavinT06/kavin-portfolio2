@@ -7,13 +7,13 @@ type Design = {
 }
 
 export const designs: Design[] = [
-  {
-    label: "Anigas Attire",
-    category: "E-commerce Fashion",
-    description: "Anigas Attire is a modern fashion web app built with Next.js.It features Docker deployment and a scalable architecture.",
-    img: "/static/designs/anigasattire.png",
-    link: "https://anigasattire.kavint.tech/",
-  },
+  // {
+  //   label: "Anigas Attire",
+  //   category: "E-commerce Fashion",
+  //   description: "Anigas Attire is a modern fashion web app built with Next.js.It features Docker deployment and a scalable architecture.",
+  //   img: "/static/designs/anigasattire.png",
+  //   link: "https://anigasattire.kavint.tech/",
+  // },
   {
     label: "Ask Jhansi",
     category: "E-commerce Multi store",

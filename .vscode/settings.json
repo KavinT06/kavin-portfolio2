@@ -1,0 +1,6 @@
+{
+  // Use the project's TypeScript (4.9) instead of VS Code's bundled version,
+  // so the editor reports the same errors as `next build`.
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true
+}

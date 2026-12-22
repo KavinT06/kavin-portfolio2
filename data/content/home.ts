@@ -8,30 +8,19 @@ type Testimonial = {
   name: string,
   job: string
 };
-type FreelanceProject = {
-  id: number;
-  title: string;
-  client: string;
-  category: string;
-  duration: string;
-  description: string;
-  technologies: string[];
-  highlights: string[];
-  image?: string;
-  link?: string;
-};
 type Experience = {
   role: string,
   company: string,
   location: string,
   period: string,
   highlights: string[],
-  stack: string[]
+  stack: string[],
+  certificate?: string, // optional URL; when set, a "Certificate" link appears on the experience row
 };
 
 
 export const skills: Skill[] = [
-    {
+  {
     title: "NextJS",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
     // style: { filter: "invert(1)" },
@@ -122,6 +111,14 @@ export const skills: Skill[] = [
     title: "Figma",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg",
   },
+  {
+    title: "Flutter",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg",
+  },
+  {
+    title: "Dart",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg",
+  },
 
 ];
 
@@ -148,47 +145,104 @@ export const testimonials: Testimonial[] = [
 
 export const experiences: Experience[] = [
   {
-    role: "React Developer Intern",
+    role: "Software Engineering Intern",
     company: "@Infomin Solutions",
-    location: "Remote",
-    period: "Oct 2025 - Mar 2026",
+    location: "Erode, Tamil Nadu",
+    period: "Oct 2025 - Apr 2026",
     highlights: [
-      "Leading end-to-end frontend development for client and personal projects using Next.js and Tailwind CSS, focusing on scalable architecture and clean component design.",
-      "Building high-performance, responsive user interfaces with modern UI systems such as MUI, DaisyUI, and Flowbite, ensuring pixel-perfect consistency across devices.",
-      "Integrating REST APIs and implementing secure authentication flows using JWT and OTP-based login systems.",
-      "Optimizing application performance by reducing unnecessary re-renders, improving component structure, and following modern React best practices.",
-      "Managing production deployments using Docker and cloud hosting platforms, ensuring stability, scalability, and maintainability."
+      "Developed web applications using React.js, Next.js, and Tailwind CSS, focusing on reusable components and maintainable frontend architecture.",
+      "Built responsive user interfaces using modern UI libraries such as Material UI, DaisyUI, and Flowbite.",
+      "Integrated REST APIs and implemented authentication workflows using JWT and OTP-based login systems.",
+      "Optimized application performance by reducing unnecessary re-renders and improving component structure.",
+      "Worked with Docker and cloud hosting platforms to support application deployment and maintainability.",
     ],
-    stack: ["React", "Next.js", "Tailwind CSS", "Node.js", "Express", "MongoDB", "JWT", "Docker", "Git"],
+    stack: [
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT",
+      "Docker",
+      "Git",
+      "Nginx",
+      "Material UI",
+      "Sass",
+      "Vercel",
+      "HTML",
+      "CSS",
+      "Javascript",
+      "Bootstrap",
+      "NodeJS",
+      "Figma",
+    ],
+     certificate: "https://drive.google.com/file/d/1kk4-IAFZdkahUNeWBYnM-NxNzwA1Eslt/view?usp=drive_link", // Infomin Solutions certificate: remove the leading // and paste your link
   },
   {
-    role: "Frontend Developer",
-    company: "Yahweh Software Solutions",
-    location: "Bengaluru",
-    period: "Jun 2025 - Jul 2025",
+    role: "Frontend Developer Intern",
+    company: "@KaranOdaka Pvt Ltd",
+    location: "Chennai, Tamil Nadu",
+    period: "Apr 2026 - Aug 2026",
     highlights: [
-      "Developed reusable and modular UI components using React and Tailwind CSS for real-world client dashboards and internal tools.",
-      "Integrated backend services using Axios and REST APIs, enabling dynamic data rendering and interactive user experiences.",
-      "Improved application performance by optimizing React state handling and minimizing unnecessary component re-renders.",
-      "Collaborated on feature enhancements and UI refinements to improve overall usability and responsiveness.",
+      "Developed modern, responsive web interfaces using React.js, Next.js, and Tailwind CSS, focusing on reusable components and clean frontend architecture.",
+      "Designed and refined modern UI experiences by brainstorming UI/UX concepts, exploring design approaches, and improving usability across devices.",
+      "Worked on UI/UX engineering, translating design ideas into functional, accessible, and visually consistent user interfaces.",
+      "Collaborated with backend developers to integrate REST APIs, coordinate data flows, and ensure seamless frontend-backend communication.",
+      "Coordinated with DevOps teams on development workflows, deployment requirements, and application delivery.",
+      "Worked closely with marketing teams to understand business requirements and align frontend interfaces with product and marketing objectives.",
+      "Explored AI-assisted software development workflows to accelerate implementation, improve code quality, and streamline problem-solving.",
+      "Applied prompt engineering techniques to guide AI coding assistants, generate implementation ideas, debug issues, and improve development workflows.",
+      "Explored harness engineering concepts, including structured instructions, reusable skills, context management, and AI-assisted development workflows.",
+      "Leveraged AI-powered development tools such as Google Antigravity and GitHub Copilot to support coding, debugging, and implementation tasks."
     ],
-    stack: ["React", "Tailwind CSS", "REST APIs", "Git"],
+    stack: [
+      "React",
+      "Next.js",
+      "JavaScript",
+      "Tailwind CSS",
+      "Modern UI Development",
+      "UI/UX Engineering",
+      "Responsive Design",
+      "REST APIs",
+      "Cross-Functional Collaboration",
+      "Prompt Engineering",
+      "AI-Assisted Development",
+      "Harness Engineering",
+      "Google Antigravity",
+      "GitHub Copilot",
+      "AI Instructions & Skills",
+      "Git"
+    ],
+     certificate: "https://drive.google.com/file/d/1dxnTtr7z7QfqR8Y7f6sfLg1KxeofAuwy/view?usp=drive_link", // KaranOdaka certificate: remove the leading // and paste your link
   },
   {
-    role: "Freelance Web Developer",
-    company: "@anigas Attire",
-    location: "Remote",
-    period: "Aug 2025 - Sept 2025",
+    role: "Junior Software Engineer",
+    company: "@Savyasasy Software Solutions Pvt. Ltd.",
+    location: "Chennai, Tamil Nadu",
+    period: "Dec 2026 - Present",
     highlights: [
-      "Built a production-ready full-stack e-commerce platform using Next.js and Tailwind CSS, focusing on scalable architecture and clean component design.",
-      "Developed complete shopping flow including product catalog, size variants, cart management(Zustand), wishlist, and checkout system.",
-      "Implemented secure authentication using JWT + OTP - based login, with protected routes and persistent session handling.",
-      "Integrated backend APIs for real - time product data, inventory handling, and user - based operations.",
-      "Structured state management efficiently to ensure smooth cart updates, quantity control, and localStorage persistence.",
-      "Optimized performance with SSR capabilities in Next.js and improved SEO using metadata strategies.",
-      "Containerized and deployed the application using Docker on IaaS infrastructure, configured reverse proxy with Nginx for production readiness.",
-      "Focused on clean code practices, modular folder structure, and scalable frontend architecture."
+      "Developing software applications using Kotlin and Android XML, building responsive interfaces and implementing application features.",
+      "Working with modern Android UI development practices to create structured, reusable, and maintainable layouts.",
+      "Exploring Flutter and cross-platform application development to expand mobile development capabilities.",
+      "Leveraging Claude AI for AI-assisted software development, code generation, debugging, and implementation workflows.",
+      "Applying harness engineering principles through structured instructions, reusable skills, context management, and AI-driven development workflows.",
+      "Accelerating development cycles through AI-assisted problem-solving, iterative implementation, and efficient engineering practices.",
+      "Exploring modern AI-powered development approaches to improve development productivity and streamline software delivery."
     ],
-    stack: ["Next.js (App Router)", "React", "Tailwind CSS", "Zustand", "JWT", "REST APIs", "Docker", "Nginx", "Git"],
+    stack: [
+      "Kotlin",
+      "Android Development",
+      "Android XML",
+      "Flutter",
+      "Dart (Basics)",
+      "Claude AI",
+      "AI-Assisted Development",
+      "Harness Engineering",
+      "Prompt Engineering",
+      "AI Instructions & Skills",
+      "Git"
+    ],
+    // certificate: "PASTE_LINK_HERE", // Savyasasy certificate: remove the leading // and paste your link
   },
 ];
