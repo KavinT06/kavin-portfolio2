@@ -220,7 +220,7 @@ export const experiences: Experience[] = [
     role: "Junior Software Engineer",
     company: "@Savyasasy Software Solutions Pvt. Ltd.",
     location: "Chennai, Tamil Nadu",
-    period: "Dec 2026 - Present",
+    period: "Aug 2026 - Present",
     highlights: [
       "Developing software applications using Kotlin and Android XML, building responsive interfaces and implementing application features.",
       "Working with modern Android UI development practices to create structured, reusable, and maintainable layouts.",
